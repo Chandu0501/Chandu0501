@@ -137,7 +137,7 @@ Plus documentation fixes for [WireMock's docs site](https://github.com/wiremock/
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
 
-1. 🎉 Merged PR [#1058](https://github.com/openrewrite/rewrite-spring/pull/1058) in [openrewrite/rewrite-spring](https://github.com/openrewrite/rewrite-spring) · <sub>yesterday</sub>
+1. 🎉 Merged PR [#1058](https://github.com/openrewrite/rewrite-spring/pull/1058) in [openrewrite/rewrite-spring](https://github.com/openrewrite/rewrite-spring) · <sub>2 days ago</sub>
 <!-- ACTIVITY:END -->
 
 <!-- LEETCODE:START -->
