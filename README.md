@@ -137,8 +137,8 @@ Plus documentation fixes for [WireMock's docs site](https://github.com/wiremock/
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
 
-1. 🎉 Merged PR [#3504](https://github.com/wiremock/wiremock/pull/3504) in [wiremock/wiremock](https://github.com/wiremock/wiremock) · <sub>5 days ago</sub>
-2. 🎉 Merged PR [#1058](https://github.com/openrewrite/rewrite-spring/pull/1058) in [openrewrite/rewrite-spring](https://github.com/openrewrite/rewrite-spring) · <sub>11 days ago</sub>
+1. 🎉 Merged PR [#3504](https://github.com/wiremock/wiremock/pull/3504) in [wiremock/wiremock](https://github.com/wiremock/wiremock) · <sub>6 days ago</sub>
+2. 🎉 Merged PR [#1058](https://github.com/openrewrite/rewrite-spring/pull/1058) in [openrewrite/rewrite-spring](https://github.com/openrewrite/rewrite-spring) · <sub>12 days ago</sub>
 <!-- ACTIVITY:END -->
 
 <!-- LEETCODE:START -->
